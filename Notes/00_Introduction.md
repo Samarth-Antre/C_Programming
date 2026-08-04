@@ -1,25 +1,55 @@
 # Introduction
 
+## History of C
+
+| Attribute | Details |
+|-----------|---------|
+| Developed By | Dennis Ritchie |
+| Developed At | Bell Laboratories (Bell Labs), USA |
+| Initial Release | 1970 |
+| Derived From | B Programming Language |
+| Programming Paradigm | Procedural Programming |
+| Language Type | General-Purpose, Compiled Programming Language |
+
+---
+
 ## Overview
 
-C is a general-purpose, compiled, procedural programming language widely used for system programming, embedded systems, operating systems, and performance-critical applications.
+C is a **general-purpose, compiled, procedural programming language** widely used for system programming, embedded systems, operating systems, and performance-critical applications.
 
 Before learning C programming, it is essential to understand how a computer executes a program. Every C program passes through multiple stages, from writing the source code to executing machine instructions on the CPU.
 
 ---
 
+## Evolution of C
+
+```text
+BCPL (1967)
+      │
+      ▼
+B Language (1970)
+      │
+      ▼
+C Language (1972)
+      │
+      ▼
+C++ (1979)
+```
+
+---
+
 ## Programming Languages
 
-A programming language is a medium used to communicate with a computer by writing instructions to solve a problem.
+A **Programming Language** is a medium used to communicate with a computer by writing instructions to solve a problem.
 
 ### Types of Programming Languages
-___________________________________________
-| Level        | Examples                 |
-|--------------|--------------------------|
-| High-Level   | C, C++, Java, Python     |
-| Middle-Level | Assembly Language        |
-| Low-Level    | Machine Language (Binary)|
-|_________________________________________|
+
+| Level | Examples |
+|--------|----------|
+| High-Level | C, C++, Java, Python |
+| Middle-Level | Assembly Language |
+| Low-Level | Machine Language (Binary) |
+
 ---
 
 ## Program vs Process
@@ -42,37 +72,37 @@ A **Toolchain** is a collection of software tools that converts human-readable s
 
 ```text
 Editor (.c)
-    │
-    ▼
+     │
+     ▼
 Preprocessor (.i)
-    │
-    ▼
+     │
+     ▼
 Compiler (.s / .asm)
-    │
-    ▼
+     │
+     ▼
 Assembler (.o / .obj)
-    │
-    ▼
+     │
+     ▼
 Linker (.exe)
-    │
-    ▼
+     │
+     ▼
 Loader
-    │
-    ▼
+     │
+     ▼
 RAM
-    │
-    ▼
+     │
+     ▼
 CPU Execution
 ```
 
-### Components
+### Toolchain Components
 
 - **Editor** – Used to write and edit source code.
 - **Preprocessor** – Processes preprocessor directives such as `#include` and `#define`.
 - **Compiler** – Converts high-level source code into assembly language.
 - **Assembler** – Converts assembly language into object code.
 - **Linker** – Combines object files and required libraries to generate an executable file.
-- **Loader** – Loads the executable program from secondary storage into RAM before execution.
+- **Loader** – Loads the executable program into RAM before execution.
 
 ---
 
@@ -88,7 +118,11 @@ An **Operating System (OS)** is system software that acts as an interface betwee
 - CPU Scheduling
 - Hardware Abstraction
 
-**Examples:** Windows, Linux, macOS
+### Examples
+
+- Windows
+- Linux
+- macOS
 
 ---
 
@@ -121,12 +155,14 @@ Performs arithmetic and logical operations such as:
 - Subtraction
 - Multiplication
 - Division
-- Logical Operations (AND, OR, NOT)
+- AND
+- OR
+- NOT
 - Comparison
 
 #### Control Unit (CU)
 
-Controls the execution of instructions and coordinates communication between the CPU, memory, and input/output devices.
+Controls instruction execution and coordinates communication between the CPU, memory, and input/output devices.
 
 #### Registers
 
@@ -134,7 +170,7 @@ Registers are high-speed memory locations inside the CPU used to store instructi
 
 #### Floating Point Unit (FPU)
 
-A specialized processing unit responsible for floating-point and mathematical calculations.
+Performs floating-point and mathematical calculations.
 
 ---
 
@@ -146,26 +182,30 @@ RAM is the primary memory used during program execution.
 
 #### Characteristics
 
-- Volatile memory
+- Volatile Memory
 - Directly accessed by the CPU
 - Stores running programs
-- Stores program instructions, variables, stack, and heap during execution
+- Stores instructions, variables, stack, and heap during execution
+
+---
 
 ### ROM (Read Only Memory)
 
 ROM is non-volatile memory that stores firmware (BIOS/UEFI), which is required to boot the computer.
 
+---
+
 ### Secondary Storage
 
 Secondary storage is used for permanent data storage.
 
-**Examples**
+#### Examples
 
-- HDD (Hard Disk Drive)
-- SSD (Solid State Drive)
+- Hard Disk Drive (HDD)
+- Solid State Drive (SSD)
 - CD/DVD
 
-Programs and data are stored permanently in secondary storage and are loaded into RAM before execution.
+Programs and data are permanently stored on secondary storage and are loaded into RAM before execution.
 
 ---
 
@@ -175,30 +215,32 @@ Programs and data are stored permanently in secondary storage and are loaded int
 
 Input devices are used to provide data to the computer.
 
-**Examples**
+#### Examples
 
 - Keyboard
 - Mouse
 
-The keyboard acts as the default **Standard Input (`stdin`)** device in C programming.
+The keyboard acts as the default **Standard Input (`stdin`)** device in C.
+
+---
 
 ### Output Devices
 
-Output devices are used to display processing results.
+Output devices display processing results.
 
-**Examples**
+#### Examples
 
 - Monitor
 - Console
 - Printer
 
-The console acts as the default **Standard Output (`stdout`)** device in C programming.
+The console acts as the default **Standard Output (`stdout`)** device in C.
 
 ---
 
 ## Motherboard
 
-The motherboard is the main circuit board that connects and enables communication between all hardware components.
+The motherboard is the primary circuit board that connects and enables communication between all hardware components.
 
 It connects:
 
@@ -213,17 +255,25 @@ It connects:
 
 ## System Bus
 
-A **Bus** is a communication pathway that transfers information between different hardware components.
+A **Bus** is a communication pathway that transfers information between hardware components.
 
 ### Types of Buses
 
 #### Data Bus
 
-Transfers data between the CPU, memory, and input/output devices.(bidirectional)
+Transfers data between the CPU, memory, and input/output devices.
+
+**Direction:** Bidirectional
+
+---
 
 #### Address Bus
 
-Transfers memory addresses from the CPU to memory.(Unidirectional)
+Transfers memory addresses from the CPU to memory.
+
+**Direction:** Unidirectional
+
+---
 
 #### Control Bus
 
@@ -271,9 +321,9 @@ Store Results
 
 - Visual Studio Code
 
-### Compiler Toolchain
+### Compiler
 
-- MinGW (GCC)
+- GCC (MinGW)
 
 ---
 
@@ -281,22 +331,23 @@ Store Results
 
 Understanding computer architecture helps programmers:
 
-- Understand how programs execute
-- Improve code efficiency
-- Optimize memory usage
-- Debug runtime issues
-- Build a strong foundation for Operating Systems, Data Structures, Embedded Systems, and System Programming
+- Understand how programs execute.
+- Improve code efficiency.
+- Optimize memory usage.
+- Debug runtime issues.
+- Build a strong foundation for Operating Systems, Data Structures, Embedded Systems, and System Programming.
 
 ---
 
 ## Quick Revision
 
-- C is a compiled, procedural programming language.
+- Dennis Ritchie developed the C programming language in **1972**.
+- C is a general-purpose, compiled, procedural programming language.
 - A Program is a passive entity stored on secondary storage.
 - A Process is a running instance of a program in RAM.
+- The Toolchain converts source code into an executable program.
 - The CPU executes only machine language (binary) instructions.
-- Every C program passes through the Toolchain before execution.
 - RAM is volatile memory used during program execution.
 - ROM stores firmware required to boot the computer.
 - The Operating System manages memory, processes, files, and hardware resources.
-- The CPU follows the **Fetch → Decode → Execute** cycle to execute every instruction.
+- Every instruction follows the **Fetch → Decode → Execute** cycle.
