@@ -1,6 +1,6 @@
 # C Programming
 
-A comprehensive collection of **C programming concepts, practice programs, assignments, and mini projects**. This repository documents my journey of mastering C Programming through structured learning, hands-on practice, and project-based development.
+A comprehensive collection of **C programming concepts, practice programs, technical notes, and mini projects**. This repository documents my journey of building strong programming fundamentals, problem-solving skills, and system-level programming knowledge through structured practice.
 
 ---
 
@@ -9,7 +9,7 @@ A comprehensive collection of **C programming concepts, practice programs, assig
 ```text
 C_Programming
 │
-├── 📄 README.mds
+├── 📄 README.md
 ├── 📄 .gitignore
 │
 ├── 📁 01_Fundamentals
@@ -76,6 +76,7 @@ C_Programming
 - Data Structures
 - Practice Problems
 - Mini Projects
+- Problem-solving and debugging
 
 ---
 

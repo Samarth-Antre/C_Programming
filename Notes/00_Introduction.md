@@ -6,7 +6,7 @@
 |-----------|---------|
 | Developed By | Dennis Ritchie |
 | Developed At | Bell Laboratories (Bell Labs), USA |
-| Initial Release | 1970 |
+| Initial Release | 1972 |
 | Derived From | B Programming Language |
 | Programming Paradigm | Procedural Programming |
 | Language Type | General-Purpose, Compiled Programming Language |
