@@ -3,7 +3,7 @@
 ## History of C
 
 | Attribute | Details |
-|-----------|---------|
+|-----------|---------|+
 | Developed By | Dennis Ritchie |
 | Developed At | Bell Laboratories (Bell Labs), USA |
 | Initial Release | 1972 |
